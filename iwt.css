@@ -7,7 +7,7 @@ body {
   color: #222;
 }
 
-/* Top bar */
+
 header {
   display: flex;
   flex-wrap: wrap;
@@ -26,7 +26,7 @@ nav a {
 }
 nav a:hover { color: #facc15; }
 
-/* Big banner */
+
 .banner {
   background: linear-gradient(to right, #2563eb, #7c3aed);
   color: white;
@@ -47,7 +47,7 @@ nav a:hover { color: #facc15; }
 }
 .button:hover { background: #eab308; }
 
-/* Product cards */
+
 h2 { text-align: center; }
 .products {
   display: grid;
